@@ -1,0 +1,94 @@
+{
+  "orders": [
+    {
+      "orderID": "050",
+      "product": "Lamp",
+      "status": "In Process",
+      "amount": "€ 45,00"
+    },
+    {
+      "orderID": "081",
+      "product": "Phone",
+      "status": "Shipped",
+      "amount": "€ 200,00"
+    },
+    {
+      "orderID": "109",
+      "product": "Tablet",
+      "status": "Shipped",
+      "amount": "€ 300,00"
+    },
+    {
+      "orderID": "123",
+      "product": "Chair",
+      "status": "In Process",
+      "amount": "€ 70,00"
+    },
+    {
+      "orderID": "124",
+      "product": "Desk",
+      "status": "Shipped",
+      "amount": "€ 400,00"
+    },
+    {
+      "orderID": "125",
+      "product": "Keyboard",
+      "status": "In Process",
+      "amount": "€ 80,00"
+    },
+    {
+      "orderID": "126",
+      "product": "Mouse",
+      "status": "Shipped",
+      "amount": "€ 30,00"
+    },
+    {
+      "orderID": "127",
+      "product": "Monitor",
+      "status": "In Process",
+      "amount": "€ 250,00"
+    },
+    {
+      "orderID": "128",
+      "product": "Printer",
+      "status": "Shipped",
+      "amount": "€ 150,00"
+    },
+    {
+      "orderID": "129",
+      "product": "Scanner",
+      "status": "In Process",
+      "amount": "€ 100,00"
+    },
+    {
+      "orderID": "130",
+      "product": "Webcam",
+      "status": "Shipped",
+      "amount": "€ 50,00"
+    },
+    {
+      "orderID": "131",
+      "product": "Headphones",
+      "status": "In Process",
+      "amount": "€ 75,00"
+    },
+    {
+      "orderID": "132",
+      "product": "Speaker",
+      "status": "Shipped",
+      "amount": "€ 120,00"
+    },
+    {
+      "orderID": "133",
+      "product": "Microphone",
+      "status": "In Process",
+      "amount": "€ 60,00"
+    },
+    {
+      "orderID": "134",
+      "product": "Software",
+      "status": "Shipped",
+      "amount": "€ 200,00"
+    }
+  ]
+}

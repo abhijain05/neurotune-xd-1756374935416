@@ -1,21 +1,60 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<mvc:View xmlns:mvc="sap.ui.core.mvc"
-  xmlns="sap.m"
-  xmlns:layout="sap.ui.layout"
-  xmlns:form="sap.ui.layout.form"
-  xmlns:core="sap.ui.core"
-  xmlns:richtexteditor="sap.ui.richtexteditor"
-  xmlns:viz="sap.viz.ui5"
-  controllerName="preview.app.controller.StarRatingFeedbackView"
-  displayBlock="true">
-  <Page title="StarRatingFeedbackView" enableScrolling="true">
-    <content>
-      <Title id="title_t84n4h3w" text="Star Rating Feedback"/>
-      <form:SimpleForm id="formContainer">
-        <form:content>
-          <!-- Empty SimpleForm content -->
-        </form:content>
-      </form:SimpleForm>
-    </content>
-  </Page>
+<mvc:View
+	xmlns:mvc="sap.ui.core.mvc"
+	xmlns="sap.m"
+	xmlns:layout="sap.ui.layout"
+	controllerName="converted.starratingfeedbackview.controller.StarRatingFeedbackView"
+	displayBlock="true"
+          xmlns:core="sap.ui.core">
+	<Page title="Star Rating Feedback" enableScrolling="true">
+		<content>
+			<VBox>
+				<HBox>
+					<Input placeholder="Search" liveChange="onSearch" width="100%" />
+					<Button text="Go" press="handleGoPress" />
+				</HBox>
+				<HBox>
+					<Text text="Filter Status" />
+					<Select id="statusFilter" selectedKey="In Process" change="onFilterChange">
+						<core:Item key="In Process" text="In Process" />
+						<core:Item key="Shipped" text="Shipped" />
+					</Select>
+				</HBox>
+				<Table id="ordersTable" items="{orders>/}" class="sapUiResponsiveTable" >
+					<columns>
+						<Column>
+							<header>
+								<Text text="Order ID" />
+							</header>
+						</Column>
+						<Column>
+							<header>
+								<Text text="Product" />
+							</header>
+						</Column>
+						<Column>
+							<header>
+								<Text text="Status" />
+							</header>
+						</Column>
+						<Column>
+							<header>
+								<Text text="Amount" />
+							</header>
+						</Column>
+					</columns>
+					<items>
+						<ColumnListItem>
+							<cells>
+								<Text text="{orders>orderID}" />
+								<Text text="{orders>product}" />
+								<Text text="{orders>status}" />
+								<Text text="{orders>amount}" />
+							</cells>
+						</ColumnListItem>
+					</items>
+				</Table>
+				<Button text="Export to CSV" press="onExportToCSV" />
+			</VBox>
+		</content>
+	</Page>
 </mvc:View>
